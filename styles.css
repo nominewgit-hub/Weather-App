@@ -2,7 +2,41 @@
 body {
   min-height: 100vh;
   font-family: 'Segoe UI', sans-serif;
-  transition: background 0.5s ease;
+  background: linear-gradient(135deg, #5b86b3, #2f4f6f);
+}
+
+body[data-weather="clear"]  { background: linear-gradient(135deg, #87CEEB, #FFD700); }
+body[data-weather="night"]  { background: linear-gradient(135deg, #1b2a49, #0b1020); }
+body[data-weather="clouds"] { background: linear-gradient(135deg, #B0C4DE, #778899); }
+body[data-weather="fog"]    { background: linear-gradient(135deg, #c5ccd3, #8b97a3); }
+body[data-weather="rain"]   { background: linear-gradient(135deg, #4682B4, #2F4F4F); }
+body[data-weather="snow"]   { background: linear-gradient(135deg, #e3eef7, #a9c1d6); }
+body[data-weather="storm"]  { background: linear-gradient(135deg, #4b4f6b, #20222f); }
+
+/* ================= WELCOME ================= */
+.welcome {
+  color: #fff;
+}
+
+.welcome-icon {
+  font-size: 4.5rem;
+  margin-bottom: 0;
+}
+
+.welcome h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.attribution {
+  padding: 32px 16px;
+  font-size: 0.85rem;
+  color: #fff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+.attribution a {
+  color: inherit;
 }
 
 /* ================= NAVBAR ================= */
@@ -58,7 +92,7 @@ body {
   border: none;
   box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
   backdrop-filter: blur(10px);
-  padding: 30px 25px;
+  padding: 20px 10px;
   max-width: 360px;
   margin: 0 auto;
 }
@@ -117,11 +151,10 @@ body {
 
 .stat-box {
   background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
-  padding: 14px 18px;
+  padding: 14px 10px;
   border-radius: 12px;
   flex: 1;
-  min-width: 130px;
-  max-width: 150px;
+  min-width: 110px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
   transition: all 0.3s ease;
   border: 1px solid rgba(0, 0, 0, 0.05);
@@ -144,9 +177,10 @@ body {
 
 .stat-value {
   display: block;
-  font-size: 1.5rem;
+  font-size: 1.35rem;
   font-weight: 700;
   color: #2c3e50;
+  white-space: nowrap;
 }
 
 /* ================= ANIMATIONS ================= */
